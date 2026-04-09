@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>萌宠游记 🐾 - 带毛孩子一起出发</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 浮动装饰元素 -->
+    <div class="floating-elements">
+        <div class="float-item paw">🐾</div>
+        <div class="float-item bone">🦴</div>
+        <div class="float-item heart">💖</div>
+        <div class="float-item star">⭐</div>
+        <div class="float-item paw2">🐾</div>
+        <div class="float-item fish">🐟</div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="logo">🐕</span>
+            <span class="brand-text">萌宠游记</span>
+        </div>
+        <div class="nav-tabs">
+            <button class="nav-tab active" data-page="explore">
+                <i class="fas fa-map-marked-alt"></i>
+                <span>探索</span>
+            </button>
+            <button class="nav-tab" data-page="social">
+                <i class="fas fa-comments"></i>
+                <span>交友</span>
+            </button>
+        </div>
+        <div class="nav-user">
+            <div class="notification-bell">
+                <i class="fas fa-bell"></i>
+                <span class="badge">3</span>
+            </div>
+            <div class="user-avatar">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=puppy&backgroundColor=ffdfbf" alt="用户头像">
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主内容区 -->
+    <main class="main-content">
+        <!-- 第一页：探索宠物友好场所 -->
+        <section id="explore-page" class="page active">
+            <!-- 英雄区 -->
+            <div class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="title-icon">🐾</span>
+                        带上毛孩子
+                        <br>
+                        <span class="highlight">一起出发！</span>
+                        <span class="title-icon bounce">✨</span>
+                    </h1>
+                    <p class="hero-subtitle">发现全国最萌的宠物友好酒店、餐厅和景点</p>
+                    
+                    <!-- 搜索框 -->
+                    <div class="search-box">
+                        <div class="search-input-wrapper">
+                            <i class="fas fa-search search-icon"></i>
+                            <input type="text" placeholder="搜索城市、酒店、景点..." class="search-input">
+                            <button class="search-btn">
+                                <i class="fas fa-paw"></i> 搜索
+                            </button>
+                        </div>
+                        <!-- 宠物类型选择 -->
+                        <div class="pet-type-selector">
+                            <button class="pet-type active" data-type="all">
+                                <span class="pet-emoji">🐾</span>
+                                <span>全部</span>
+                            </button>
+                            <button class="pet-type" data-type="dog">
+                                <span class="pet-emoji">🐕</span>
+                                <span>狗狗</span>
+                            </button>
+                            <button class="pet-type" data-type="cat">
+                                <span class="pet-emoji">🐈</span>
+                                <span>猫咪</span>
+                            </button>
+                            <button class="pet-type" data-type="small">
+                                <span class="pet-emoji">🐰</span>
+                                <span>小宠</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 英雄区插图 -->
+                <div class="hero-illustration">
+                    <div class="illustration-container">
+                        <div class="travel-pet">🐕</div>
+                        <div class="travel-items">
+                            <span class="item suitcase">🧳</span>
+                            <span class="item camera">📷</span>
+                            <span class="item map">🗺️</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 分类标签 -->
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="all">
+                    <span class="tab-icon">🏠</span>
+                    <span>全部</span>
+                </button>
+                <button class="category-tab" data-category="hotel">
+                    <span class="tab-icon">🏨</span>
+                    <span>酒店</span>
+                </button>
+                <button class="category-tab" data-category="restaurant">
+                    <span class="tab-icon">🍽️</span>
+                    <span>餐厅</span>
+                </button>
+                <button class="category-tab" data-category="attraction">
+                    <span class="tab-icon">🎡</span>
+                    <span>景点</span>
+                </button>
+                <button class="category-tab" data-category="cafe">
+                    <span class="tab-icon">☕</span>
+                    <span>咖啡厅</span>
+                </button>
+            </div>
+
+            <!-- 热门推荐 -->
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-deco">🔥</span>
+                    热门推荐
+                    <span class="title-deco">🔥</span>
+                </h2>
+                <a href="#" class="view-all">查看全部 <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+            <!-- 卡片网格 -->
+            <div class="cards-grid">
+                <!-- 酒店卡片1 -->
+                <div class="place-card" data-category="hotel">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400&h=300&fit=crop" alt="萌宠度假酒店">
+                        <div class="card-badges">
+                            <span class="badge-hot">🔥 热门</span>
+                            <span class="badge-pet">🐕 狗狗友好</span>
+                        </div>
+                        <button class="favorite-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">云朵萌宠度假酒店</h3>
+                            <div class="card-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                        </div>
+                        <p class="card-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            杭州市西湖区 · 距你 2.5km
+                        </p>
+                        <div class="card-features">
+                            <span class="feature-tag">🛏️ 宠物床</span>
+                            <span class="feature-tag">🥣 食盆提供</span>
+                            <span class="feature-tag">🎾 宠物乐园</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price">
+                                <span class="price-symbol">¥</span>
+                                <span class="price-value">388</span>
+                                <span class="price-unit">/晚起</span>
+                            </div>
+                            <button class="btn-primary">
+                                <i class="fas fa-paw"></i> 查看详情
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 餐厅卡片 -->
+                <div class="place-card" data-category="restaurant">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=300&fit=crop" alt="汪星人餐厅">
+                        <div class="card-badges">
+                            <span class="badge-new">✨ 新开</span>
+                            <span class="badge-pet">🐕 狗狗友好</span>
+                        </div>
+                        <button class="favorite-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">汪星人主题餐厅</h3>
+                            <div class="card-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                            </div>
+                        </div>
+                        <p class="card-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            杭州市滨江区 · 距你 5.2km
+                        </p>
+                        <div class="card-features">
+                            <span class="feature-tag">🍖 宠物餐食</span>
+                            <span class="feature-tag">🎪 玩耍区</span>
+                            <span class="feature-tag">📸 拍照角</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price">
+                                <span class="price-symbol">¥</span>
+                                <span class="price-value">128</span>
+                                <span class="price-unit">/人均</span>
+                            </div>
+                            <button class="btn-primary">
+                                <i class="fas fa-paw"></i> 查看详情
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 景点卡片 -->
+                <div class="place-card" data-category="attraction">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400&h=300&fit=crop" alt="宠物公园">
+                        <div class="card-badges">
+                            <span class="badge-pet">🐕🐈 全宠物</span>
+                        </div>
+                        <button class="favorite-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">阳光草坪宠物公园</h3>
+                            <div class="card-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                        <p class="card-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            杭州市余杭区 · 距你 8.1km
+                        </p>
+                        <div class="card-features">
+                            <span class="feature-tag">🌳 大草坪</span>
+                            <span class="feature-tag">💧 饮水点</span>
+                            <span class="feature-tag">🚿 清洁站</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price">
+                                <span class="price-value free">免费</span>
+                            </div>
+                            <button class="btn-primary">
+                                <i class="fas fa-paw"></i> 查看详情
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 咖啡厅卡片 -->
+                <div class="place-card" data-category="cafe">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400&h=300&fit=crop" alt="猫咪咖啡厅">
+                        <div class="card-badges">
+                            <span class="badge-pet">🐈 猫咪友好</span>
+                        </div>
+                        <button class="favorite-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">喵星人咖啡馆</h3>
+                            <div class="card-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                            </div>
+                        </div>
+                        <p class="card-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            杭州市拱墅区 · 距你 3.8km
+                        </p>
+                        <div class="card-features">
+                            <span class="feature-tag">🐱 猫爬架</span>
+                            <span class="feature-tag">🥛 宠物奶</span>
+                            <span class="feature-tag">🧸 玩具区</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price">
+                                <span class="price-symbol">¥</span>
+                                <span class="price-value">58</span>
+                                <span class="price-unit">/人均</span>
+                            </div>
+                            <button class="btn-primary">
+                                <i class="fas fa-paw"></i> 查看详情
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 酒店卡片2 -->
+                <div class="place-card" data-category="hotel">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400&h=300&fit=crop" alt="森林木屋">
+                        <div class="card-badges">
+                            <span class="badge-pet">🐕🐈 全宠物</span>
+                        </div>
+                        <button class="favorite-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">森林木屋度假村</h3>
+                            <div class="card-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                        <p class="card-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            杭州市临安区 · 距你 25km
+                        </p>
+                        <div class="card-features">
+                            <span class="feature-tag">🏡 独栋木屋</span>
+                            <span class="feature-tag">🌲 森林环境</span>
+                            <span class="feature-tag">🔥 篝火晚会</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price">
+                                <span class="price-symbol">¥</span>
+                                <span class="price-value">688</span>
+                                <span class="price-unit">/晚起</span>
+                            </div>
+                            <button class="btn-primary">
+                                <i class="fas fa-paw"></i> 查看详情
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 景点卡片2 -->
+                <div class="place-card" data-category="attraction">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400&h=300&fit=crop" alt="湖畔步道">
+                        <div class="card-badges">
+                            <span class="badge-pet">🐕 狗狗友好</span>
+                        </div>
+                        <button class="favorite-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">西湖宠物友好步道</h3>
+                            <div class="card-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                        </div>
+                        <p class="card-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            杭州市西湖区 · 距你 1.2km
+                        </p>
+                        <div class="card-features">
+                            <span class="feature-tag">🚶 环湖步道</span>
+                            <span class="feature-tag">🌸 风景优美</span>
+                            <span class="feature-tag">🅿️ 宠物停车</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price">
+                                <span class="price-value free">免费</span>
+                            </div>
+                            <button class="btn-primary">
+                                <i class="fas fa-paw"></i> 查看详情
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 附近推荐 -->
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-deco">📍</span>
+                    附近好去处
+                    <span class="title-deco">📍</span>
+                </h2>
+            </div>
+
+            <div class="nearby-list">
+                <div class="nearby-item">
+                    <div class="nearby-icon">🏪</div>
+                    <div class="nearby-info">
+                        <h4>萌宠便利商店</h4>
+                        <p>宠物用品 · 24小时营业 · 距你 300m</p>
+                    </div>
+                    <div class="nearby-rating">
+                        <i class="fas fa-star"></i> 4.5
+                    </div>
+                </div>
+                <div class="nearby-item">
+                    <div class="nearby-icon">🏥</div>
+                    <div class="nearby-info">
+                        <h4>爱心宠物医院</h4>
+                        <p>医疗服务 · 急诊 · 距你 800m</p>
+                    </div>
+                    <div class="nearby-rating">
+                        <i class="fas fa-star"></i> 4.8
+                    </div>
+                </div>
+                <div class="nearby-item">
+                    <div class="nearby-icon">🛁</div>
+                    <div class="nearby-info">
+                        <h4>泡泡宠物美容</h4>
+                        <p>美容洗护 · SPA · 距你 1.2km</p>
+                    </div>
+                    <div class="nearby-rating">
+                        <i class="fas fa-star"></i> 4.6
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第二页：交友与评论 -->
+        <section id="social-page" class="page">
+            <!-- 社交页面头部 -->
+            <div class="social-header">
+                <h1 class="social-title">
+                    <span class="bounce">🐾</span>
+                    萌宠社交圈
+                    <span class="bounce">🐾</span>
+                </h1>
+                <p class="social-subtitle">结识志同道合的铲屎官，分享养宠快乐</p>
+                
+                <!-- 快速操作按钮 -->
+                <div class="quick-actions">
+                    <button class="action-btn primary">
+                        <i class="fas fa-plus-circle"></i>
+                        <span>发布动态</span>
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-search"></i>
+                        <span>找朋友</span>
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>活动</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 社交标签页 -->
+            <div class="social-tabs">
+                <button class="social-tab active" data-tab="moments">
+                    <span class="tab-emoji">📸</span>
+                    <span>萌宠动态</span>
+                </button>
+                <button class="social-tab" data-tab="friends">
+                    <span class="tab-emoji">🐕‍🦺</span>
+                    <span>宠物交友</span>
+                </button>
+                <button class="social-tab" data-tab="reviews">
+                    <span class="tab-emoji">⭐</span>
+                    <span>评价交流</span>
+                </button>
+            </div>
+
+            <!-- 动态内容区 -->
+            <div class="social-content">
+                <!-- 萌宠动态 -->
+                <div id="moments-panel" class="tab-panel active">
+                    <!-- 发布框 -->
+                    <div class="post-creator">
+                        <div class="creator-header">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=puppy&backgroundColor=ffdfbf" alt="我的头像" class="creator-avatar">
+                            <div class="creator-input">
+                                <input type="text" placeholder="分享你和毛孩子的快乐时光...">
+                            </div>
+                        </div>
+                        <div class="creator-actions">
+                            <button class="creator-btn">
+                                <i class="fas fa-image"></i> 图片
+                            </button>
+                            <button class="creator-btn">
+                                <i class="fas fa-map-marker-alt"></i> 位置
+                            </button>
+                            <button class="creator-btn">
+                                <i class="fas fa-smile"></i> 表情
+                            </button>
+                            <button class="creator-btn">
+                                <i class="fas fa-tag"></i> 话题
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- 动态列表 -->
+                    <div class="moments-list">
+                        <!-- 动态1 -->
+                        <div class="moment-card">
+                            <div class="moment-header">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=happy&backgroundColor=c0aede" alt="用户头像" class="moment-avatar">
+                                <div class="moment-user">
+                                    <h4 class="user-name">小柯基的主人</h4>
+                                    <p class="post-time">2小时前 · 西湖区</p>
+                                </div>
+                                <button class="follow-btn">+ 关注</button>
+                            </div>
+                            <div class="moment-content">
+                                <p class="moment-text">
+                                    今天带布丁去云朵酒店玩了一整天！🎉 酒店提供的宠物床超级舒服，还有专门的狗狗乐园，布丁玩疯了～强烈推荐给大家！👍
+                                    <span class="hashtag">#宠物友好酒店</span>
+                                    <span class="hashtag">#柯基日常</span>
+                                </p>
+                                <div class="moment-images">
+                                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=300&h=300&fit=crop" alt="宠物照片">
+                                    <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?w=300&h=300&fit=crop" alt="宠物照片">
+                                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=300&h=300&fit=crop" alt="宠物照片">
+                                </div>
+                                <div class="moment-place">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>云朵萌宠度假酒店</span>
+                                </div>
+                            </div>
+                            <div class="moment-actions">
+                                <button class="action-item">
+                                    <i class="far fa-heart"></i>
+                                    <span>128</span>
+                                </button>
+                                <button class="action-item">
+                                    <i class="far fa-comment"></i>
+                                    <span>23</span>
+                                </button>
+                                <button class="action-item">
+                                    <i class="far fa-share-square"></i>
+                                    <span>分享</span>
+                                </button>
+                            </div>
+                            <!-- 评论区 -->
+                            <div class="comments-section">
+                                <div class="comment-item">
+                                    <span class="comment-user">金毛妈妈：</span>
+                                    <span class="comment-text">看起来好棒！下周也带我家毛毛去 😍</span>
+                                </div>
+                                <div class="comment-item">
+                                    <span class="comment-user">铲屎官小王：</span>
+                                    <span class="comment-text">布丁太可爱了！求偶遇 🐕</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 动态2 -->
+                        <div class="moment-card">
+                            <div class="moment-header">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=cat&backgroundColor=b6e3f4" alt="用户头像" class="moment-avatar">
+                                <div class="moment-user">
+                                    <h4 class="user-name">咪咪的铲屎官</h4>
+                                    <p class="post-time">5小时前 · 滨江区</p>
+                                </div>
+                                <button class="follow-btn followed">已关注</button>
+                            </div>
+                            <div class="moment-content">
+                                <p class="moment-text">
+                                    喵星人咖啡馆真的太适合带猫咪去了！☕ 环境很安静，还有专门的猫爬架和玩具，咪咪玩了一下午都不肯走 😂
+                                    <span class="hashtag">#猫咪友好</span>
+                                    <span class="hashtag">#周末好去处</span>
+                                </p>
+                                <div class="moment-images">
+                                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=300&h=300&fit=crop" alt="猫咪照片">
+                                    <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=300&h=300&fit=crop" alt="猫咪照片">
+                                </div>
+                                <div class="moment-place">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>喵星人咖啡馆</span>
+                                </div>
+                            </div>
+                            <div class="moment-actions">
+                                <button class="action-item liked">
+                                    <i class="fas fa-heart"></i>
+                                    <span>256</span>
+                                </button>
+                                <button class="action-item">
+                                    <i class="far fa-comment"></i>
+                                    <span>45</span>
+                                </button>
+                                <button class="action-item">
+                                    <i class="far fa-share-square"></i>
+                                    <span>分享</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 动态3 -->
+                        <div class="moment-card">
+                            <div class="moment-header">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=dog&backgroundColor=ffd5dc" alt="用户头像" class="moment-avatar">
+                                <div class="moment-user">
+                                    <h4 class="user-name">二哈的日常</h4>
+                                    <p class="post-time">昨天 · 余杭区</p>
+                                </div>
+                                <button class="follow-btn">+ 关注</button>
+                            </div>
+                            <div class="moment-content">
+                                <p class="moment-text">
+                                    阳光草坪宠物公园真的是遛狗圣地！🌳 草地超级大，还有很多小伙伴可以一起玩。最重要的是免费！💚
+                                    <span class="hashtag">#宠物公园</span>
+                                    <span class="hashtag">#免费好去处</span>
+                                </p>
+                                <div class="moment-images">
+                                    <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=300&h=300&fit=crop" alt="狗狗照片">
+                                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=300&h=300&fit=crop" alt="狗狗照片">
+                                    <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?w=300&h=300&fit=crop" alt="狗狗照片">
+                                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=300&h=300&fit=crop" alt="狗狗照片">
+                                </div>
+                                <div class="moment-place">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>阳光草坪宠物公园</span>
+                                </div>
+                            </div>
+                            <div class="moment-actions">
+                                <button class="action-item">
+                                    <i class="far fa-heart"></i>
+                                    <span>89</span>
+                                </button>
+                                <button class="action-item">
+                                    <i class="far fa-comment"></i>
+                                    <span>12</span>
+                                </button>
+                                <button class="action-item">
+                                    <i class="far fa-share-square"></i>
+                                    <span>分享</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 宠物交友 -->
+                <div id="friends-panel" class="tab-panel">
+                    <div class="friends-section">
+                        <!-- 我的宠物资料卡 -->
+                        <div class="my-pet-card">
+                            <div class="pet-card-bg"></div>
+                            <div class="pet-card-content">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=mydog&backgroundColor=ffdfbf" alt="我的宠物" class="my-pet-avatar">
+                                <div class="my-pet-info">
+                                    <h3>布丁 🐕</h3>
+                                    <p>柯基 · 2岁 · 男生</p>
+                                    <div class="pet-tags">
+                                        <span class="pet-tag">活泼</span>
+                                        <span class="pet-tag">爱吃</span>
+                                        <span class="pet-tag">社交达人</span>
+                                    </div>
+                                </div>
+                                <button class="edit-profile-btn">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                            <div class="pet-stats">
+                                <div class="stat-item">
+                                    <span class="stat-value">12</span>
+                                    <span class="stat-label">好友</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">48</span>
+                                    <span class="stat-label">动态</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">156</span>
+                                    <span class="stat-label">获赞</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 推荐好友 -->
+                        <div class="section-header">
+                            <h2 class="section-title">
+                                <span class="title-deco">💕</span>
+                                可能想认识
+                                <span class="title-deco">💕</span>
+                            </h2>
+                        </div>
+
+                        <div class="friend-suggestions">
+                            <div class="friend-card">
+                                <div class="friend-avatar-wrapper">
+                                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=golden&backgroundColor=c0aede" alt="宠物头像">
+                                    <span class="online-status online"></span>
+                                </div>
+                                <div class="friend-info">
+                                    <h4>毛毛 🦮</h4>
+                                    <p>金毛 · 3岁 · 女生</p>
+                                    <p class="friend-location">
+                                        <i class="fas fa-map-marker-alt"></i> 距你 2km
+                                    </p>
+                                    <div class="friend-tags">
+                                        <span>温顺</span>
+                                        <span>爱游泳</span>
+                                    </div>
+                                </div>
+                                <button class="add-friend-btn">
+                                    <i class="fas fa-plus"></i> 交友
+                                </button>
+                            </div>
+
+                            <div class="friend-card">
+                                <div class="friend-avatar-wrapper">
+                                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=husky&backgroundColor=b6e3f4" alt="宠物头像">
+                                    <span class="online-status"></span>
+                                </div>
+                                <div class="friend-info">
+                                    <h4>雪球 🐕</h4>
+                                    <p>哈士奇 · 1岁 · 男生</p>
+                                    <p class="friend-location">
+                                        <i class="fas fa-map-marker-alt"></i> 距你 3.5km
+                                    </p>
+                                    <div class="friend-tags">
+                                        <span>调皮</span>
+                                        <span>爱拆家</span>
+                                    </div>
+                                </div>
+                                <button class="add-friend-btn">
+                                    <i class="fas fa-plus"></i> 交友
+                                </button>
+                            </div>
+
+                            <div class="friend-card">
+                                <div class="friend-avatar-wrapper">
+                                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=cat2&backgroundColor=ffd5dc" alt="宠物头像">
+                                    <span class="online-status online"></span>
+                                </div>
+                                <div class="friend-info">
+                                    <h4>橘子 🐈</h4>
+                                    <p>橘猫 · 2岁 · 男生</p>
+                                    <p class="friend-location">
+                                        <i class="fas fa-map-marker-alt"></i> 距你 1.8km
+                                    </p>
+                                    <div class="friend-tags">
+                                        <span>慵懒</span>
+                                        <span>吃货</span>
+                                    </div>
+                                </div>
+                                <button class="add-friend-btn">
+                                    <i class="fas fa-plus"></i> 交友
+                                </button>
+                            </div>
+
+                            <div class="friend-card">
+                                <div class="friend-avatar-wrapper">
+                                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=poodle&backgroundColor=ffdfbf" alt="宠物头像">
+                                    <span class="online-status"></span>
+                                </div>
+                                <div class="friend-info">
+                                    <h4>奶茶 🐩</h4>
+                                    <p>贵宾 · 4岁 · 女生</p>
+                                    <p class="friend-location">
+                                        <i class="fas fa-map-marker-alt"></i> 距你 5km
+                                    </p>
+                                    <div class="friend-tags">
+                                        <span>优雅</span>
+                                        <span>聪明</span>
+                                    </div>
+                                </div>
+                                <button class="add-friend-btn">
+                                    <i class="fas fa-plus"></i> 交友
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 附近活动 -->
+                        <div class="section-header">
+                            <h2 class="section-title">
+                                <span class="title-deco">🎉</span>
+                                附近活动
+                                <span class="title-deco">🎉</span>
+                            </h2>
+                        </div>
+
+                        <div class="activity-list">
+                            <div class="activity-card">
+                                <div class="activity-date">
+                                    <span class="date-day">15</span>
+                                    <span class="date-month">4月</span>
+                                </div>
+                                <div class="activity-info">
+                                    <h4>周末狗狗聚会 🎾</h4>
+                                    <p><i class="fas fa-map-marker-alt"></i> 阳光草坪宠物公园</p>
+                                    <p><i class="fas fa-users"></i> 已有 23 人报名</p>
+                                </div>
+                                <button class="join-btn">参加</button>
+                            </div>
+                            <div class="activity-card">
+                                <div class="activity-date">
+                                    <span class="date-day">20</span>
+                                    <span class="date-month">4月</span>
+                                </div>
+                                <div class="activity-info">
+                                    <h4>宠物摄影大赛 📸</h4>
+                                    <p><i class="fas fa-map-marker-alt"></i> 西湖风景区</p>
+                                    <p><i class="fas fa-gift"></i> 奖品丰富</p>
+                                </div>
+                                <button class="join-btn">参加</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 评价交流 -->
+                <div id="reviews-panel" class="tab-panel">
+                    <div class="reviews-section">
+                        <!-- 评价筛选 -->
+                        <div class="review-filters">
+                            <button class="filter-btn active">全部</button>
+                            <button class="filter-btn">酒店</button>
+                            <button class="filter-btn">餐厅</button>
+                            <button class="filter-btn">景点</button>
+                            <button class="filter-btn">最新</button>
+                        </div>
+
+                        <!-- 评价列表 -->
+                        <div class="reviews-list">
+                            <!-- 评价1 -->
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=user1&backgroundColor=c0aede" alt="用户头像" class="reviewer-avatar">
+                                    <div class="reviewer-info">
+                                        <h4>快乐铲屎官</h4>
+                                        <div class="review-meta">
+                                            <span class="review-rating">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </span>
+                                            <span class="review-date">2024-04-05</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="review-place">
+                                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=100&h=100&fit=crop" alt="场所图片">
+                                    <div class="place-info">
+                                        <h5>云朵萌宠度假酒店</h5>
+                                        <span class="place-type">🏨 酒店</span>
+                                    </div>
+                                </div>
+                                <div class="review-content">
+                                    <p class="review-text">
+                                        带我家柯基来住了一晚，体验超级棒！👍 酒店提供的宠物床很舒适，还有专门的狗狗餐具和玩具。工作人员对宠物很友善，还会主动帮忙遛狗。早餐也有宠物专属餐食，真的很贴心！
+                                    </p>
+                                    <div class="review-images">
+                                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=200&h=200&fit=crop" alt="评价图片">
+                                        <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?w=200&h=200&fit=crop" alt="评价图片">
+                                    </div>
+                                    <div class="review-tags">
+                                        <span class="review-tag good">✅ 宠物床舒适</span>
+                                        <span class="review-tag good">✅ 服务周到</span>
+                                        <span class="review-tag good">✅ 环境干净</span>
+                                    </div>
+                                </div>
+                                <div class="review-footer">
+                                    <button class="review-action">
+                                        <i class="far fa-thumbs-up"></i> 有用 (23)
+                                    </button>
+                                    <button class="review-action">
+                                        <i class="far fa-comment"></i> 回复 (5)
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- 评价2 -->
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=user2&backgroundColor=b6e3f4" alt="用户头像" class="reviewer-avatar">
+                                    <div class="reviewer-info">
+                                        <h4>猫咪控</h4>
+                                        <div class="review-meta">
+                                            <span class="review-rating">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="far fa-star"></i>
+                                            </span>
+                                            <span class="review-date">2024-04-03</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="review-place">
+                                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=100&h=100&fit=crop" alt="场所图片">
+                                    <div class="place-info">
+                                        <h5>喵星人咖啡馆</h5>
+                                        <span class="place-type">☕ 咖啡厅</span>
+                                    </div>
+                                </div>
+                                <div class="review-content">
+                                    <p class="review-text">
+                                        环境很好，很适合带猫咪来。有专门的猫爬架和玩具区，猫咪玩得很开心。咖啡也不错，就是周末人有点多，建议错峰来。
+                                    </p>
+                                    <div class="review-tags">
+                                        <span class="review-tag good">✅ 猫咪设施齐全</span>
+                                        <span class="review-tag warn">⚠️ 周末人多</span>
+                                    </div>
+                                </div>
+                                <div class="review-footer">
+                                    <button class="review-action">
+                                        <i class="far fa-thumbs-up"></i> 有用 (15)
+                                    </button>
+                                    <button class="review-action">
+                                        <i class="far fa-comment"></i> 回复 (3)
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- 评价3 -->
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=user3&backgroundColor=ffd5dc" alt="用户头像" class="reviewer-avatar">
+                                    <div class="reviewer-info">
+                                        <h4>遛狗达人</h4>
+                                        <div class="review-meta">
+                                            <span class="review-rating">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </span>
+                                            <span class="review-date">2024-04-01</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="review-place">
+                                    <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=100&h=100&fit=crop" alt="场所图片">
+                                    <div class="place-info">
+                                        <h5>阳光草坪宠物公园</h5>
+                                        <span class="place-type">🌳 景点</span>
+                                    </div>
+                                </div>
+                                <div class="review-content">
+                                    <p class="review-text">
+                                        杭州最棒的宠物公园！🌟 草地超级大，狗狗可以尽情奔跑。还有很多小伙伴可以一起玩，我家狗狗每次来都超级开心。最重要的是免费！有饮水点和清洁站，设施很完善。
+                                    </p>
+                                    <div class="review-images">
+                                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=200&h=200&fit=crop" alt="评价图片">
+                                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=200&h=200&fit=crop" alt="评价图片">
+                                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=200&h=200&fit=crop" alt="评价图片">
+                                    </div>
+                                    <div class="review-tags">
+                                        <span class="review-tag good">✅ 空间大</span>
+                                        <span class="review-tag good">✅ 设施完善</span>
+                                        <span class="review-tag good">✅ 免费</span>
+                                    </div>
+                                </div>
+                                <div class="review-footer">
+                                    <button class="review-action">
+                                        <i class="far fa-thumbs-up"></i> 有用 (45)
+                                    </button>
+                                    <button class="review-action">
+                                        <i class="far fa-comment"></i> 回复 (8)
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 底部导航 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo">🐕</span>
+                <span>萌宠游记</span>
+            </div>
+            <p class="footer-text">带毛孩子一起探索世界的美好</p>
+            <div class="footer-links">
+                <a href="#">关于我们</a>
+                <a href="#">联系方式</a>
+                <a href="#">用户协议</a>
+                <a href="#">隐私政策</a>
+            </div>
+            <p class="copyright">© 2024 萌宠游记 PetTravel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
